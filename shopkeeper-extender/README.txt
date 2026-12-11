@@ -2,8 +2,8 @@
 Contributors: getbowtied
 Tags: shopkeeper, woocommerce, theme
 Requires at least: 6.0
-Tested up to: 7.1
-Stable tag: 11.5
+Tested up to: 7.2
+Stable tag: 11.6
 Requires PHP: 7.4.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -145,6 +145,9 @@ Start your journey to success today and elevate your online store to the next le
 [Shopkeeper Demo](https://shopkeeper.getbowtied.com)
 
 == Changelog ==
+
+= 11.6 =
+* Compatibility update with WordPress 7.2.0.
 
 = 11.5 =
 * Compatibility update with WordPress 7.1.5.
